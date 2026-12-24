@@ -84,10 +84,6 @@ migiwa/
       README.md
       instruction.en.md
       instruction.ja.md
-      practice/
-        char-count-extra.md
-        char-count-plain.md
-        sample.txt
 
   research/
     position-paper-outline.md
@@ -103,4 +99,4 @@ migiwa/
 - `docs/19-contact-metabolism.md` extends temporal contact pressure into fermentation, distillation, taste, conductance, and catabolic care.
 - `observation-shelf/` contains dated, non-canonical observations and provenance records.
 - `cases/` contains real incidents and demos read through Migiwa, and the template for adding one. Cases are not canonical.
-- `experimental/` contains non-canonical samples for trying Migiwa with AI agents. The files in `experimental/entry-check/practice/` are harmless test material, not skills to install.
+- `experimental/` contains non-canonical samples for trying Migiwa with AI agents. The practice skill used in the first pilot is kept in history, not in the tree.
