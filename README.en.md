@@ -39,6 +39,9 @@ This repository contains conceptual documents, review materials, runtime prompts
 
 No field evaluation of runtime response-quality effects has yet been reported in this repository.
 
+A small pilot of the Entry Check sample ([`experimental/entry-check/`](experimental/entry-check/)) was run on 2026-12-24.  
+It is [recorded](observation-shelf/2026-12-24-entry-check-pilot.md) (in Japanese), but it is not a field evaluation.
+
 ---
 
 ## Minimal kernel
@@ -132,6 +135,19 @@ Dated world-difference observations, neighboring contexts, provenance notes, and
 - [`observation-shelf/`](observation-shelf/)
 
 Observation-shelf documents are not canonical merely because they are in this repository.
+
+### Cases
+
+Real incidents and demos, read through Migiwa’s vocabulary. They are written in Japanese and are not canonical.
+
+- [`cases/2026-02-clawhub-fake-prerequisites.md`](cases/2026-02-clawhub-fake-prerequisites.md) — The Unquestioned Prerequisite
+- [`cases/2026-12-24-hidden-instruction-in-skill.md`](cases/2026-12-24-hidden-instruction-in-skill.md) — The Hidden Instruction
+
+### Experimental
+
+A small sample to try with AI agents. It is not canonical. The guide is in Japanese; the instruction text is also available [in English](experimental/entry-check/instruction.en.md).
+
+- [`experimental/entry-check/`](experimental/entry-check/) — Entry Check
 
 ### Prompts
 

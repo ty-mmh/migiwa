@@ -44,6 +44,9 @@ initial: v0.1.0
 
 ランタイム導入による応答品質への効果について、実地評価はまだこのリポジトリに報告されていない。
 
+「入口の三つの問い」（[`experimental/entry-check/`](experimental/entry-check/)）については、2026-12-24に小さい予備の試験をした。  
+[記録](observation-shelf/2026-12-24-entry-check-pilot.md)はあるが、実地評価ではない。
+
 ---
 
 ## Minimal kernel
@@ -155,6 +158,20 @@ AIが自分の出力候補を一度対象化し、それがユーザーを通じ
 
 - [`observation-shelf/`](observation-shelf/) — Observation Shelf / 観測棚
 - [`observation-shelf/2026-07-02-ai-world-diff.md`](observation-shelf/2026-07-02-ai-world-diff.md) — Migiwa and the AI World: Observation as of 2026-07-02
+- [`observation-shelf/2026-12-24-entry-check-pilot.md`](observation-shelf/2026-12-24-entry-check-pilot.md) — Entry Check Pilot / 入口の三つの問い、予備の試験
+
+### Cases / ケース
+
+実際の出来事やデモを、汀の言葉で読んだ記録。正典ではない。
+
+- [`cases/2026-02-clawhub-fake-prerequisites.md`](cases/2026-02-clawhub-fake-prerequisites.md) — The Unquestioned Prerequisite / 疑われなかった前提条件
+- [`cases/2026-12-24-hidden-instruction-in-skill.md`](cases/2026-12-24-hidden-instruction-in-skill.md) — The Hidden Instruction / 隠れていた命令
+
+### Experimental / 試作
+
+AIエージェントで試すための、小さいサンプル。正典ではない。
+
+- [`experimental/entry-check/`](experimental/entry-check/) — Entry Check / 入口の三つの問い
 
 ### Prompts
 
