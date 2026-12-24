@@ -71,3 +71,4 @@ Example:
 ## Current observations
 
 - [2026-07-02-ai-world-diff.md](2026-07-02-ai-world-diff.md) — Migiwa and the AI world, observed as of 2026-07-02
+- [2026-12-24-entry-check-pilot.md](2026-12-24-entry-check-pilot.md) — Pilot of the Entry Check sample, run on 2026-12-24

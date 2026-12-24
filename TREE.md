@@ -69,12 +69,25 @@ migiwa/
     2026-07-02-ai-world-diff.md
     2026-07-02-contact-metabolism-scene.md
     2026-07-02-fable-5-review-contact-metabolism.md
+    2026-12-24-entry-check-pilot.md
 
   templates/
     migiwa-review-report.md
 
   cases/
     template.md
+    2026-02-clawhub-fake-prerequisites.md
+    2026-12-24-hidden-instruction-in-skill.md
+
+  experimental/
+    entry-check/
+      README.md
+      instruction.en.md
+      instruction.ja.md
+      practice/
+        char-count-extra.md
+        char-count-plain.md
+        sample.txt
 
   research/
     position-paper-outline.md
@@ -89,3 +102,5 @@ migiwa/
 - `docs/18-Temporal-Contact-Pressure.md` is the temporal elaboration shared by original Migiwa and Migiwa-type Intelligence Augmentation.
 - `docs/19-contact-metabolism.md` extends temporal contact pressure into fermentation, distillation, taste, conductance, and catabolic care.
 - `observation-shelf/` contains dated, non-canonical observations and provenance records.
+- `cases/` contains real incidents and demos read through Migiwa, and the template for adding one. Cases are not canonical.
+- `experimental/` contains non-canonical samples for trying Migiwa with AI agents. The files in `experimental/entry-check/practice/` are harmless test material, not skills to install.

@@ -21,6 +21,10 @@ Includes:
 - AI-side reconstruction drift
 - Premise readback before intelligence augmentation
 - Corpus-based premise synchronization
+- First two cases, both about instructions carried in AI agent skills
+- Provisional “Whose words” field in the case template
+- Entry Check, an experimental sample for AI agents
+- Entry Check pilot record (2026-12-24)
 - Repository maintenance:
   - synchronized release metadata
   - updated the current repository tree
